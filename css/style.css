@@ -1,0 +1,23 @@
+.form-boot{
+    width: 700px;
+    margin: auto;
+    margin-top:100px ;
+    background-color: rgba(10, 21, 227, 0.752);
+    padding: 50px;
+    border-radius: 10px;
+    box-shadow: 20px 10px 10px rgb(11, 222, 237);
+}
+
+.text-center{
+   margin-top: 20px;
+   margin-bottom: 20px;
+    color: rgb(239, 220, 16);
+}
+
+.btn{
+    margin-top: 20px;
+    margin-bottom: 40px;
+    background-color: rgba(2, 2, 22, 0.803);
+    color: rgb(25, 219, 90);
+    border: none;
+}/**/
